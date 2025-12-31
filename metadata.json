@@ -1,0 +1,5 @@
+{
+  "name": "GenTool : UML Genius",
+  "description": "An AI-powered UML diagram generator using Gemini and Mermaid.js. Describe your system, and get instant visual representations.",
+  "requestFramePermissions": []
+}

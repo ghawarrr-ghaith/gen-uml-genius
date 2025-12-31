@@ -1,0 +1,51 @@
+[
+    {
+        "id": "default-flowchart",
+        "title": "Authentication Flow",
+        "prompt": "Manual Input",
+        "timestamp": 1704060000000,
+        "code": "flowchart TD\n    Start([Start]) --> Login{User Logged In?}\n    Login -- No --> Credentials[Enter Credentials]\n    Credentials --> Auth{Validate}\n    Auth -- Success --> Home[Home Page]\n    Auth -- Fail --> Credentials\n    Login -- Yes --> Home\n    Home --> End([End])"
+    },
+    {
+        "id": "default-sequence",
+        "title": "Payment Processing",
+        "prompt": "Manual Input",
+        "timestamp": 1704060100000,
+        "code": "sequenceDiagram\n    participant U as User\n    participant A as API\n    participant P as Processor\n    U->>A: Submit Payment\n    A->>P: Process Transaction\n    P-->>A: Success\n    A-->>U: Confirm Receipt"
+    },
+    {
+        "id": "default-class",
+        "title": "E-commerce Schema",
+        "prompt": "Manual Input",
+        "timestamp": 1704060200000,
+        "code": "classDiagram\n    class Product {\n        +String name\n        +Float price\n        +save()\n    }\n    class Order {\n        +Date date\n        +total()\n    }\n    class Customer {\n        +String email\n    }\n    Customer \"1\" --> \"*\" Order\n    Order \"1\" --> \"*\" Product"
+    },
+    {
+        "id": "default-er",
+        "title": "Database Relations",
+        "prompt": "Manual Input",
+        "timestamp": 1704060300000,
+        "code": "erDiagram\n    USER ||--o{ POST : writes\n    POST ||--|{ COMMENT : contains\n    USER {\n        string username\n        string email\n    }"
+    },
+    {
+        "id": "default-state",
+        "title": "Order Status Life-cycle",
+        "prompt": "Manual Input",
+        "timestamp": 1704060400000,
+        "code": "stateDiagram-v2\n    [*] --> Pending\n    Pending --> Processing : Payment Confirmed\n    Processing --> Shipped : Dispatched\n    Shipped --> Delivered : Arrived\n    Delivered --> [*]"
+    },
+    {
+        "id": "default-gantt",
+        "title": "Project Timeline",
+        "prompt": "Manual Input",
+        "timestamp": 1704060500000,
+        "code": "gantt\n    title Development Sprint\n    dateFormat  YYYY-MM-DD\n    section UI\n    Design          :2024-01-01, 7d\n    Implementation  :2024-01-08, 14d\n    section Backend\n    Database Setup  :2024-01-01, 5d\n    API Dev         :2024-01-06, 15d"
+    },
+    {
+        "id": "default-mindmap",
+        "title": "Feature Brainstorm",
+        "prompt": "Manual Input",
+        "timestamp": 1704060600000,
+        "code": "mindmap\n    root((UML Genius))\n        AI Features\n            Gemini Flash\n            Auto Detection\n        Architecture\n            React\n            Mermaid.js\n        Output\n            SVG Download\n            Code Copy"
+    }
+]
